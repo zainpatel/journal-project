@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Research | Advancing Knowledge Through Research</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f4f8ff;
+    color:#222;
+}
+
+header{
+    background:linear-gradient(135deg,#0d47a1,#1976d2);
+    color:white;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:500;
+}
+
+.hero{
+    min-height:80vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    background:linear-gradient(rgba(13,71,161,0.85),
+    rgba(25,118,210,0.85)),
+    url('https://images.unsplash.com/photo-1532094349884-543bc11b234d');
+    background-size:cover;
+    background-position:center;
+    color:white;
+}
+
+.hero-content h1{
+    font-size:60px;
+    margin-bottom:15px;
+}
+
+.hero-content p{
+    font-size:20px;
+    max-width:700px;
+    margin:auto;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:14px 32px;
+    background:white;
+    color:#1565c0;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+.section{
+    padding:80px 8%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:38px;
+    color:#0d47a1;
+    margin-bottom:50px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:18px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+.card h3{
+    color:#1565c0;
+    margin-bottom:10px;
+}
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:25px;
+    text-align:center;
+}
+
+.stat-box{
+    background:white;
+    padding:35px;
+    border-radius:18px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+.stat-box h2{
+    color:#1565c0;
+    font-size:40px;
+}
+
+.cta{
+    background:linear-gradient(135deg,#1565c0,#42a5f5);
+    color:white;
+    text-align:center;
+    padding:80px 8%;
+}
+
+footer{
+    background:#0d47a1;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+.hero-content h1{
+    font-size:40px;
+}
+nav ul{
+    gap:12px;
+    font-size:14px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Asif Research</div>
+
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Publications</a></li>
+            <li><a href="#">Authors</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Discover. Publish. Inspire.</h1>
+        <p>
+            A modern platform for researchers, innovators,
+            and scholars to share knowledge and shape the future.
+        </p>
+
+        <a href="#" class="btn">Submit Research</a>
+    </div>
+</section>
+
+<section class="section">
+    <h2 class="section-title">Featured Research Areas</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Artificial Intelligence</h3>
+            <p>
+                Explore cutting-edge developments in machine learning,
+                neural networks, and intelligent systems.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Computer Science</h3>
+            <p>
+                Research focused on software engineering,
+                cybersecurity, cloud computing, and data science.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Engineering</h3>
+            <p>
+                Innovative solutions in mechanical,
+                civil, electrical, and industrial engineering.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section class="section">
+    <h2 class="section-title">Journal Statistics</h2>
+
+    <div class="stats">
+
+        <div class="stat-box">
+            <h2>250+</h2>
+            <p>Published Papers</p>
+        </div>
+
+        <div class="stat-box">
+            <h2>120+</h2>
+            <p>Researchers</p>
+        </div>
+
+        <div class="stat-box">
+            <h2>45K+</h2>
+            <p>Downloads</p>
+        </div>
+
+        <div class="stat-box">
+            <h2>18</h2>
+            <p>Countries Reached</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="cta">
+    <h2>Ready To Publish Your Research?</h2>
+    <p style="margin-top:15px;">
+        Join our growing community of researchers and contribute
+        to global innovation.
+    </p>
+
+    <a href="#" class="btn" style="margin-top:25px;">
+        Start Submission
+    </a>
+</section>
+
+<footer>
+    © 2026 A Research Journal. All Rights Reserved.
+</footer>
+
+</body>
+</html>
